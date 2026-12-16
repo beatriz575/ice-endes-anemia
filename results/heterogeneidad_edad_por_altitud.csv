@@ -1,0 +1,7 @@
+modelo,grupo_altitud,n_curvas,cambio_prob_6_a_59_meses,sd_entre_ninos
+Regresión logística,Menos de 2 500 m,70,-0.27,0.026
+Regresión logística,2 500 a 3 500 m,70,-0.299,0.021
+Regresión logística,Más de 3 500 m,70,-0.302,0.017
+Gradient Boosting,Menos de 2 500 m,70,-0.312,0.045
+Gradient Boosting,2 500 a 3 500 m,70,-0.286,0.037
+Gradient Boosting,Más de 3 500 m,70,-0.232,0.043
