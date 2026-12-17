@@ -1,9 +1,13 @@
 # ICE (Individual Conditional Expectation) aplicado a la anemia infantil - ENDES 2024
 
-**Autora:** Beatriz Umiña Machaca (código 230035)
-**Curso:** Recuperación [Exposición de Curso]: Nuevos Temas, Semana 6
-**Subtema asignado:** Individual Conditional Expectation (ICE)
-**Video de la exposición:** pendiente (se agregará al publicarlo en YouTube)
+| Dato | Detalle |
+|---|---|
+| **Autora** | Beatriz Umiña Machaca |
+| **Código de estudiante** | 230035 |
+| **Curso** | Ciencia de Datos, VIII semestre |
+| **Subtema asignado** | Individual Conditional Expectation (ICE) |
+| **Video de la exposición** | Pendiente (se agregará al publicarlo en YouTube) |
+| **Repositorio** | https://github.com/beatriz575/ice-endes-anemia |
 
 ## Pregunta de investigación
 
