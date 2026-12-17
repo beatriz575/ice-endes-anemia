@@ -6,7 +6,7 @@
 | **Código de estudiante** | 230035 |
 | **Curso** | Ciencia de Datos, VIII semestre |
 | **Subtema asignado** | Individual Conditional Expectation (ICE) |
-| **Video de la exposición** | Pendiente (se agregará al publicarlo en YouTube) |
+| **Video de la exposición** | https://github.com/beatriz575/ice-endes-anemia |
 | **Repositorio** | https://github.com/beatriz575/ice-endes-anemia |
 
 ## Pregunta de investigación
