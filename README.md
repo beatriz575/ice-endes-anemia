@@ -87,7 +87,7 @@ Requiere Python 3.10 o superior y Git. Ejecutar los comandos desde la carpeta ra
 - ICE asume que se pueden variar las variables de forma independiente; altitud, área y educación de la madre están correlacionadas, así que algunas combinaciones evaluadas pueden ser poco realistas.
 - Son asociaciones, no efectos causales.
 - No se incluyen índice de riqueza ni suplementación con hierro, que estarían en otros módulos de ENDES.
-- Los gráficos dibujan 200 niños (edad), 210 niños (70 por grupo de altitud) y 300 niños (150 urbanos y 150 rurales) para no saturar; el PDP y los cálculos de curvas usan todo el conjunto de prueba.
+- Los gráficos y las cifras de heterogeneidad usan muestras para no saturar: 200 niños para la edad, 70 por grupo de altitud y 150 por área (urbana y rural). El PDP de la edad usa todo el conjunto de prueba.
 
 ## Referencias
 
